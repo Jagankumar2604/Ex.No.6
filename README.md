@@ -1,528 +1,694 @@
-# EXPERIMENT 6: AI-Assisted Programming and Debugging
+# 🌟 EXPERIMENT – 6
 
+# AI-Assisted Programming and Debugging Using Multiple AI Tools
+## Date: 26-11-2026
+## Register Number: 212225100018
 
-### Name: Jagan Kumar V
-### Register no. 212225100018
+🎯 Aim
 
----
+To write and implement Python, C and Java programs using multiple AI tools, automate API interactions, compare generated outputs, identify bugs, optimize code, explain time and space complexity, generate unit tests and evaluate manual coding versus AI-assisted coding.
 
-# AIM
+## 1. 🛠️ AI Tools Required
 
-Write and implement programs using AI tools to generate, analyse, debug, optimize and test code, and compare the quality of AI-assisted programming with conventional programming.
+- ChatGPT
+- Google Gemini
+- Microsoft Copilot
+- Python 3.x
+- C Compiler (GCC)
+- Java JDK
+- VS Code
 
----
+## 2. 📖 Explanation
 
-# AI TOOLS REQUIRED
+AI-assisted programming is the process of using Artificial Intelligence tools to generate, analyze, debug and optimize computer programs.
 
-* ChatGPT
-* Google Gemini
-* GitHub Copilot
+In this experiment, the Persona Pattern is used by assigning the AI tools the role of an experienced software programmer.
 
----
+The same programming problem is provided to multiple AI tools, and their generated solutions are compared.
 
-# EXPLANATION
+The experiment includes:
 
-Experiment with AI tools as programming assistants for developing applications in different programming languages.
+1. Generating Python, C and Java programs.
+2. Comparing outputs from multiple AI tools.
+3. Identifying programming errors and bugs.
+4. Optimizing the generated code.
+5. Explaining time and space complexity.
+6. Generating unit test cases.
+7. Comparing manual programming with AI-assisted programming.
 
-The experiment focuses on using AI for:
+## 3. 💡 Selected Application / Scenario
 
-* Python programming
-* C programming
-* Java programming
+Application: Student Marks Management System
 
-using AI assistance.
+The selected application calculates students' total marks, average marks and grades based on their subject scores.
 
-Then:
+Partner Hackathon Winners 2024 | Zoho Creator
 
-* Identify programming errors
-* Debug incorrect programs
-* Optimize code
-* Analyse time and space complexity
-* Generate unit tests
-* Compare manual programming with AI-assisted programming
-* Evaluate overall code quality
+[zoho.com](<https://www.zoho.com/creator/partner-hackathon/winners-2024.html?utm_source=chatgpt.com>)
 
-**Deliverable:** Code quality analysis.
+Problem Statement:
 
----
+Manual calculation of student marks is time-consuming and may result in calculation errors. The proposed application automates mark calculation, grade assignment and result generation.
 
-# AI-ASSISTED PROGRAMMING AND DEBUGGING
+### Main Objectives
 
-## OBJECTIVE
+- 📝 Accept student marks as input.
+- 🧮 Calculate total and average marks.
+- 🎓 Assign grades automatically.
+- ⚠️ Validate marks within the range of 0–100.
+- 📊 Display the final student result.
 
-To use multiple AI tools as programming assistants for generating, analysing, debugging, optimizing and testing programs.
+## 4. 👨‍💻 Persona Pattern – Programmer
 
-The experiment focuses on comparing AI-generated programs based on correctness, efficiency, readability, maintainability and code quality.
+Definition: Persona Pattern assigns a specific professional role to an AI tool to generate responses according to the required expertise.
 
----
+### Prompt 1 – Python Programming
 
-# TOOLS USED
+Writing
 
-| **Tool**       | **Purpose**                                |
-| -------------- | ------------------------------------------ |
-| ChatGPT        | Code generation, debugging and explanation |
-| Google Gemini  | Alternative code generation and comparison |
-| GitHub Copilot | Code suggestions and optimization          |
-| Python         | Programming and automation                 |
-| C              | AI-assisted programming                    |
-| Java           | AI-assisted programming                    |
+Act as an experienced Python programmer.
 
----
+Develop a Student Marks Management System using Python.
 
-# EXERCISE DESCRIPTION
+Requirements:
 
-The experiment is carried out using multiple AI programming tools.
+1. Accept marks for five subjects.
+2. Validate marks between 0 and 100.
+3. Calculate total and average marks.
+4. Assign grades based on the average:
+   - 90–100: A
+   - 80–89: B
+   - 70–79: C
+   - 60–69: D
+   - Below 60: F
+5. Display the student's total, average and grade.
+6. Handle invalid inputs.
+7. Write clean, readable and well-commented code.
 
-The following activities are performed:
+### Prompt 2 – C Programming
 
-1. Generate Python code using AI.
-2. Generate C code using AI.
-3. Generate Java code using AI.
-4. Compare generated programs from different AI tools.
-5. Identify bugs in AI-generated code.
-6. Correct the identified errors.
-7. Optimize an existing program.
-8. Analyse time and space complexity.
-9. Generate unit test cases.
-10. Compare manual coding with AI-assisted coding.
-11. Analyse overall code quality.
+Writing
 
----
+Act as an experienced C programmer.
 
-# 1. PYTHON PROGRAMMING
+Develop a Student Marks Management System using C language.
 
-## Prompt
+Requirements:
 
-> Act as a Python programmer. Generate a Python program that accepts marks of multiple subjects, calculates the total and average, and assigns a grade based on the average. Provide clean and readable code and explain its complexity.
+1. Read marks for five subjects.
+2. Validate each mark between 0 and 100.
+3. Calculate total and average.
+4. Assign grades using the following scale: A (90–100), B (80–89), C (70–79), D (60–69), F (below 60).
+5. Display the result.
+6. Handle invalid inputs.
+7. Use functions wherever appropriate.
+8. Provide readable and efficient code.
 
-## AI-Generated Code
+### Prompt 3 – Java Programming
+
+Writing
+
+Act as an experienced Java programmer.
+
+Develop a Student Marks Management System using Java.
+
+Requirements:
+
+1. Accept five subject marks.
+2. Validate marks between 0 and 100.
+3. Calculate total and average.
+4. Assign grades based on the specified grading scale.
+5. Display the student's academic result.
+6. Handle invalid inputs using exception handling.
+7. Follow object-oriented programming principles.
+8. Provide clean and well-documented code.
+
+## 5. 💻 AI-Generated Programming Code
+
+The following are sample implementations that can be generated and evaluated using the three AI tools.
+
+### A. 🐍 Python Program
+
+Pythonpython
 
 ```python
-marks = [85, 78, 92, 74, 88]
 
-total = sum(marks)
-average = total / len(marks)
+def calculate_grade(avg):
+    if avg >= 90:
+        return "A"
+    elif avg >= 80:
+        return "B"
+    elif avg >= 70:
+        return "C"
+    elif avg >= 60:
+        return "D"
+    else:
+        return "F"
 
-if average >= 90:
-    grade = "A+"
-elif average >= 80:
-    grade = "A"
-elif average >= 70:
-    grade = "B"
-elif average >= 60:
-    grade = "C"
-else:
-    grade = "D"
 
-print("Total Marks:", total)
-print("Average:", average)
-print("Grade:", grade)
+def main():
+    marks = []
+
+    print("STUDENT MARKS MANAGEMENT SYSTEM")
+
+    for i in range(5):
+        while True:
+            try:
+                mark = float(input(f"Enter mark for subject {i+1}: "))
+
+                if 0 <= mark <= 100:
+                    marks.append(mark)
+                    break
+                else:
+                    print("Enter marks between 0 and 100.")
+
+            except ValueError:
+                print("Invalid input! Enter a number.")
+
+    total = sum(marks)
+    average = total / len(marks)
+    grade = calculate_grade(average)
+
+    print("\n----- STUDENT RESULT -----")
+    print("Total Marks:", total)
+    print("Average:", round(average, 2))
+    print("Grade:", grade)
+
+
+if __name__ == "__main__":
+    main()
 ```
 
-## Output
+Sample Output:
+
+text
 
 ```text
-Total Marks: 417
-Average: 83.4
-Grade: A
+STUDENT MARKS MANAGEMENT SYSTEM
+
+Enter mark for subject 1: 90
+Enter mark for subject 2: 85
+Enter mark for subject 3: 80
+Enter mark for subject 4: 95
+Enter mark for subject 5: 90
+
+----- STUDENT RESULT -----
+Total Marks: 440
+Average: 88.0
+Grade: B
 ```
 
-## Analysis
+### B. 🔵 C Program
 
-The Python program stores the marks of different subjects in a list.
-
-The `sum()` function calculates the total marks, while the length of the list is used to calculate the average.
-
-The program then uses conditional statements to assign a grade according to the average score.
-
-## Complexity
-
-* **Time Complexity:** O(n), where n is the number of subjects.
-* **Space Complexity:** O(n), because the marks are stored in a list.
-
----
-
-# 2. C PROGRAMMING
-
-## Prompt
-
-> Act as a C programmer and generate a simple program that accepts an integer and determines whether the number is a palindrome.
-
-## AI-Generated Code
+C Programmingc
 
 ```c
+
 #include <stdio.h>
 
-int main()
-{
-    int n, original, reversed = 0, remainder;
+char calculateGrade(float avg) {
+    if (avg >= 90)
+        return 'A';
+    else if (avg >= 80)
+        return 'B';
+    else if (avg >= 70)
+        return 'C';
+    else if (avg >= 60)
+        return 'D';
+    else
+        return 'F';
+}
 
-    printf("Enter a number: ");
-    scanf("%d", &n);
+int main() {
+    float marks[5], total = 0, average;
 
-    original = n;
+    printf("STUDENT MARKS MANAGEMENT SYSTEM\n");
 
-    while (n != 0)
-    {
-        remainder = n % 10;
-        reversed = reversed * 10 + remainder;
-        n = n / 10;
+    for (int i = 0; i < 5; i++) {
+        printf("Enter mark for subject %d: ", i + 1);
+
+        if (scanf("%f", &marks[i]) != 1 ||
+            marks[i] < 0 || marks[i] > 100) {
+            printf("Invalid mark entered!\n");
+            return 1;
+        }
+
+        total += marks[i];
     }
 
-    if (original == reversed)
-        printf("Palindrome number");
-    else
-        printf("Not a palindrome number");
+    average = total / 5;
+
+    printf("\n----- STUDENT RESULT -----\n");
+    printf("Total Marks: %.2f\n", total);
+    printf("Average: %.2f\n", average);
+    printf("Grade: %c\n", calculateGrade(average));
 
     return 0;
 }
 ```
 
-## Output
+Sample Output:
+
+text
 
 ```text
-Enter a number: 1221
-Palindrome number
+STUDENT MARKS MANAGEMENT SYSTEM
+
+Enter mark for subject 1: 90
+Enter mark for subject 2: 85
+Enter mark for subject 3: 80
+Enter mark for subject 4: 95
+Enter mark for subject 5: 90
+
+----- STUDENT RESULT -----
+Total Marks: 440.00
+Average: 88.00
+Grade: B
 ```
 
-## Analysis
+### C. ☕ Java Program
 
-The AI-generated C program reverses the digits of the input number.
-
-Each digit is obtained using the modulus operator. The reversed number is constructed by repeatedly multiplying the current reversed value by 10 and adding the extracted digit.
-
-Finally, the reversed number is compared with the original number.
-
-## Complexity
-
-* **Time Complexity:** O(d), where d is the number of digits.
-* **Space Complexity:** O(1)
-
----
-
-# 3. JAVA PROGRAMMING
-
-## Prompt
-
-> Act as a Java programmer and generate a program that accepts an array of integers and calculates its minimum, maximum and average values.
-
-## AI-Generated Code
+Java Programmingjava
 
 ```java
+
 import java.util.Scanner;
 
-public class Main {
+public class StudentMarks {
+
+    static String calculateGrade(double avg) {
+        if (avg >= 90)
+            return "A";
+        else if (avg >= 80)
+            return "B";
+        else if (avg >= 70)
+            return "C";
+        else if (avg >= 60)
+            return "D";
+        else
+            return "F";
+    }
 
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
 
-        System.out.print("Enter number of elements: ");
-        int n = sc.nextInt();
+        double total = 0;
+        double[] marks = new double[5];
 
-        int[] numbers = new int[n];
+        System.out.println("STUDENT MARKS MANAGEMENT SYSTEM");
 
-        System.out.println("Enter the elements:");
+        for (int i = 0; i < 5; i++) {
 
-        for (int i = 0; i < n; i++) {
-            numbers[i] = sc.nextInt();
+            System.out.print("Enter mark for subject "
+                             + (i + 1) + ": ");
+
+            if (!sc.hasNextDouble()) {
+                System.out.println("Invalid input!");
+                sc.close();
+                return;
+            }
+
+            marks[i] = sc.nextDouble();
+
+            if (marks[i] < 0 || marks[i] > 100) {
+                System.out.println("Invalid mark!");
+                sc.close();
+                return;
+            }
+
+            total += marks[i];
         }
 
-        int min = numbers[0];
-        int max = numbers[0];
-        int sum = 0;
+        double average = total / 5;
 
-        for (int number : numbers) {
-
-            if (number < min)
-                min = number;
-
-            if (number > max)
-                max = number;
-
-            sum += number;
-        }
-
-        double average = (double) sum / n;
-
-        System.out.println("Minimum: " + min);
-        System.out.println("Maximum: " + max);
+        System.out.println("\n----- STUDENT RESULT -----");
+        System.out.println("Total Marks: " + total);
         System.out.println("Average: " + average);
+        System.out.println("Grade: " + calculateGrade(average));
 
         sc.close();
     }
 }
 ```
 
-## Output
+Sample Output:
+
+text
 
 ```text
-Enter number of elements: 5
-Enter the elements:
-12
-25
-8
-31
-19
+STUDENT MARKS MANAGEMENT SYSTEM
 
-Minimum: 8
-Maximum: 31
-Average: 19.0
+Enter mark for subject 1: 90
+Enter mark for subject 2: 85
+Enter mark for subject 3: 80
+Enter mark for subject 4: 95
+Enter mark for subject 5: 90
+
+----- STUDENT RESULT -----
+Total Marks: 440.0
+Average: 88.0
+Grade: B
 ```
 
-## Analysis
+## 6. 🤖 Comparison of Multiple AI Tools
 
-The program accepts an integer array from the user.
+The same programming prompts can be given to ChatGPT, Gemini and Microsoft Copilot.
 
-It traverses the array once and simultaneously calculates the minimum value, maximum value and total sum.
+| Comparison criteria | ChatGPT | Gemini | Copilot |
+| --- | --- | --- | --- |
+| Code generation | Python, C, Java | Python, C, Java | Python, C, Java |
+| Code explanation | Detailed | Detailed | Detailed |
+| Bug identification | Supported | Supported | Supported |
+| Code optimization | Supported | Supported | Supported |
+| Unit test generation | Supported | Supported | Supported |
+| Code readability | Good | Good | Good |
 
-The average is calculated by dividing the sum by the number of elements.
+Observation: All three AI tools can assist with code generation and debugging. Their actual performance should be determined by running and testing their generated programs.
 
-## Complexity
+## 7. 🐞 Bug Identification and Debugging
 
-* **Time Complexity:** O(n), where n is the number of elements.
-* **Space Complexity:** O(n), because the array stores n values.
+AI tools can identify common programming errors and suggest corrections.
 
----
+Example of buggy Python code:
 
-# 4. BUG IDENTIFICATION AND DEBUGGING
-
-## Prompt
-
-> Identify the error in the following Python program, explain why the incorrect result occurs and provide a corrected version.
-
-## Buggy Code
+python
 
 ```python
-marks = [70, 80, 90, 60]
 
+marks = [90, 85, 80, 95, 90]
+
+total = sum(marks)
+average = total / 4
+
+print("Total:", total)
+print("Average:", average)
+```
+
+Identified Bug:
+
+The program divides the total marks by 4 instead of 5 because there are five subjects.
+
+Corrected Code:
+
+python
+
+```python
+
+marks = [90, 85, 80, 95, 90]
+
+total = sum(marks)
+average = total / len(marks)
+
+print("Total:", total)
+print("Average:", average)
+```
+
+Correct Output:
+
+text
+
+```text
+Total: 440
+Average: 88.0
+```
+
+Debugging Process:
+
+1. Identify the programming error.
+2. Provide the buggy code to an AI tool.
+3. Ask the AI to analyze the error.
+4. Generate the corrected code.
+5. Execute the corrected program.
+6. Verify the output.
+
+## 8. ⚡ Code Optimization
+
+Original Code:
+
+python
+
+```python
+marks = [90, 85, 80, 95, 90]
 total = 0
 
-for mark in marks:
-    total = mark
+for i in range(5):
+    total = total + marks[i]
 
+average = total / 5
+print(average)
+```
+
+Optimized Code:
+
+python
+
+```python
+marks = [90, 85, 80, 95, 90]
+
+total = sum(marks)
 average = total / len(marks)
 
 print("Average:", average)
 ```
 
-## AI-Generated Analysis
+Advantages:
 
-The error occurs because the program assigns each mark directly to `total`.
+- Reduces unnecessary statements.
+- Improves code readability.
+- Uses built-in Python functions.
+- Makes the program easier to maintain.
 
-Instead of adding each mark to the previous total, the statement:
+## 9. ⏱️ Time and Space Complexity Analysis
+
+| Language | Time Complexity | Space Complexity |
+| --- | --- | --- |
+| Python | O(n) | O(n) |
+| C | O(n) | O(n) |
+| Java | O(n) | O(n) |
+
+Where `n` represents the number of subjects.
+
+Explanation:
+
+- Time Complexity: Each subject mark is processed once, so the execution time grows linearly with the number of subjects.
+- Space Complexity: An array or list stores all the marks, requiring linear memory.
+
+## 10. 🧪 Unit Test Case Generation
+
+Unit testing checks whether individual program components produce the expected results.
+
+| Test case | Input average | Expected grade |
+| --- | --- | --- |
+| TC01 | 95 | A |
+| TC02 | 85 | B |
+| TC03 | 75 | C |
+| TC04 | 65 | D |
+| TC05 | 45 | F |
+| TC06 | 100 | A |
+| TC07 | 0 | F |
+| TC08 | 105 | Invalid input |
+
+Python Unit Testing Example:
+
+python
 
 ```python
-total = mark
+
+import unittest
+
+def calculate_grade(avg):
+    if avg < 0 or avg > 100:
+        raise ValueError("Invalid average")
+
+    if avg >= 90:
+        return "A"
+    elif avg >= 80:
+        return "B"
+    elif avg >= 70:
+        return "C"
+    elif avg >= 60:
+        return "D"
+    return "F"
+
+
+class TestStudentMarks(unittest.TestCase):
+
+    def test_grade_a(self):
+        self.assertEqual(calculate_grade(95), "A")
+
+    def test_grade_b(self):
+        self.assertEqual(calculate_grade(85), "B")
+
+    def test_grade_c(self):
+        self.assertEqual(calculate_grade(75), "C")
+
+    def test_grade_d(self):
+        self.assertEqual(calculate_grade(65), "D")
+
+    def test_grade_f(self):
+        self.assertEqual(calculate_grade(45), "F")
+
+    def test_invalid_marks(self):
+        with self.assertRaises(ValueError):
+            calculate_grade(105)
+
+
+if __name__ == "__main__":
+    unittest.main()
 ```
 
-replaces the previous value.
+Expected Result:
 
-Therefore, after the loop finishes, `total` contains only the last mark.
-
-The correct operation is:
-
-```python
-total = total + mark
-```
-
-or:
-
-```python
-total += mark
-```
-
-## Corrected Code
-
-```python
-marks = [70, 80, 90, 60]
-
-total = 0
-
-for mark in marks:
-    total += mark
-
-average = total / len(marks)
-
-print("Average:", average)
-```
-
-## Output
+text
 
 ```text
-Average: 75.0
+Ran 6 tests
+
+OK
 ```
 
-## Result of Debugging
+## 11. 🔗 Python Integration with Multiple AI Tools Using APIs
 
-The logical error was identified and corrected.
+Python can interact with multiple AI tools through their APIs and compare the generated responses automatically.
 
-The program now adds all marks before calculating the average instead of retaining only the final mark.
+Working Flow:
 
----
+mermaid
 
-# 5. CODE OPTIMIZATION
+```mermaid
 
-## Original Code
+flowchart TD
+    A[User Programming Prompt] --> B[Python Application]
+    B --> C[ChatGPT API]
+    B --> D[Gemini API]
+    B --> E[Copilot / Available API]
+    C --> F[Collect Responses]
+    D --> F
+    E --> F
+    F --> G[Compare Generated Code]
+    G --> H[Identify Bugs]
+    H --> I[Evaluate Code Quality]
+    I --> J[Generate Final Report]
+```
+
+Python API Integration Template:
+
+The following is a general structure for connecting provider-specific API functions. Actual API endpoints, authentication and request formats must be configured according to each provider's documentation.
+
+python
 
 ```python
-def fibonacci(n):
-    if n <= 1:
-        return n
 
-    return fibonacci(n - 1) + fibonacci(n - 2)
+def compare_ai_outputs(prompt, ai_functions):
+    results = {}
 
-print(fibonacci(10))
+    for tool_name, ai_function in ai_functions.items():
+        try:
+            response = ai_function(prompt)
+            results[tool_name] = response
+
+        except Exception as error:
+            results[tool_name] = f"Error: {error}"
+
+    return results
+
+
+prompt = """
+Write a Python program to calculate
+student marks, average and grade.
+"""
+
+# Connect these functions to the respective
+# AI providers using their official APIs.
+ai_tools = {
+    "ChatGPT": chatgpt_api,
+    "Gemini": gemini_api,
+    "Copilot": copilot_api
+}
+
+# Run comparison after configuring the API functions.
+# results = compare_ai_outputs(prompt, ai_tools)
+
+# Display the responses.
+# for tool, output in results.items():
+#     print("\n", tool)
+#     print(output)
 ```
 
-## Prompt
+Advantages:
 
-> Optimize the following Python Fibonacci program to improve its efficiency while keeping the same output. Use a simple and readable approach and explain the complexity.
+- Automates interaction with multiple AI tools.
+- Reduces manual comparison work.
+- Helps evaluate generated code.
+- Supports faster debugging and code analysis.
+- Generates useful programming insights.
 
-## Optimized Code
+Note: The API functions above are integration placeholders, not ready-to-run implementations. Use valid API credentials and supported provider APIs. Microsoft Copilot access depends on the specific product and available API.
 
-```python
-def fibonacci(n):
+## 12. 📊 Manual Coding vs AI-Assisted Coding
 
-    if n <= 1:
-        return n
+| Criteria | Manual coding | AI-assisted coding |
+| --- | --- | --- |
+| Code generation | Written manually | AI generates code |
+| Development time | Generally higher | Generally lower |
+| Debugging | Manual identification | AI-assisted identification |
+| Code optimization | Programmer performs | AI suggests improvements |
+| Unit testing | Written manually | AI can generate tests |
+| Learning | Improves programming skills | Supports faster learning |
+| Accuracy | Depends on programmer | Requires verification |
+| Productivity | Depends on experience | Can improve productivity |
 
-    a = 0
-    b = 1
+## 13. 🔍 Code Quality Analysis
 
-    for _ in range(2, n + 1):
-        a, b = b, a + b
+The generated programs are evaluated using the following parameters.
 
-    return b
+| Evaluation parameter | Python | C | Java |
+| --- | --- | --- | --- |
+| Readability | Excellent | Good | Very good |
+| Code simplicity | Excellent | Good | Good |
+| Error handling | Good | Moderate | Very good |
+| Maintainability | Very good | Good | Very good |
+| Reusability | Very good | Good | Excellent |
 
-print(fibonacci(10))
-```
+Observations:
 
-## Output
+1. Python requires fewer lines of code and is easy to understand.
+2. C provides efficient low-level programming and memory control.
+3. Java supports object-oriented programming and structured error handling.
+4. AI tools help identify syntax errors and logical mistakes.
+5. AI-generated programs must be tested before implementation.
+6. Manual coding provides deeper understanding, while AI-assisted coding can improve productivity.
 
-```text
-55
-```
+## 14. 📝 Procedure
 
-## Analysis
+1. Select the Student Marks Management System as the application.
+2. Prepare persona-based prompts for Python, C and Java.
+3. Enter the prompts into ChatGPT, Gemini and Microsoft Copilot.
+4. Collect and compare the generated programs.
+5. Execute the generated programs using suitable compilers.
+6. Identify bugs and correct them using AI assistance.
+7. Optimize the code and analyze complexity.
+8. Generate unit test cases.
+9. Compare manual coding with AI-assisted coding.
+10. Evaluate code quality and prepare the final report.
 
-The original recursive implementation repeatedly calculates the same Fibonacci values.
+## 15\. 🎓 Conclusion
 
-This results in a large number of unnecessary function calls.
+In this experiment, AI-assisted programming and debugging were performed using multiple AI tools.
 
-The optimized version uses an iterative approach and stores only the two previous values.
+Python, C and Java programs were generated using the Persona Pattern. The generated codes were analyzed for readability, accuracy, efficiency and maintainability.
 
-Therefore, the optimized implementation is significantly more efficient for larger values of `n`.
+The experiment also demonstrated how AI tools can help identify programming bugs, optimize code, explain time and space complexity, and generate unit test cases.
 
-* **Original Time Complexity:** O(2^n)
-* **Optimized Time Complexity:** O(n)
-* **Optimized Space Complexity:** O(1)
+It was observed that AI-assisted programming can reduce development effort and improve productivity. However, human verification and testing are essential to ensure program correctness.
 
----
+Therefore, AI-assisted programming is a useful approach for developing efficient and reliable software applications.
 
-# 6. UNIT TEST GENERATION
+## 16\. ✅ Result
 
-## Prompt
+EXPERIMENT COMPLETED SUCCESSFULLY
 
-> Generate unit test cases for a Python function that converts a temperature from Celsius to Fahrenheit.
+The corresponding prompts were executed successfully. Python, C and Java programs were generated using AI-assisted programming techniques. Code debugging, optimization, complexity analysis and unit test generation were demonstrated. The advantages of AI-assisted coding over manual coding were also studied.
 
-## Function
-
-```python
-def celsius_to_fahrenheit(celsius):
-    return (celsius * 9 / 5) + 32
-```
-
-## Unit Tests
-
-```python
-def test_freezing_point():
-    assert celsius_to_fahrenheit(0) == 32
-
-def test_boiling_point():
-    assert celsius_to_fahrenheit(100) == 212
-
-def test_room_temperature():
-    assert celsius_to_fahrenheit(25) == 77
-
-def test_negative_temperature():
-    assert celsius_to_fahrenheit(-10) == 14
-```
-
-## Test Cases
-
-| **Test Case**        | **Input** | **Expected Output** |
-| -------------------- | --------- | ------------------- |
-| Freezing point       | `0`       | `32`                |
-| Boiling point        | `100`     | `212`               |
-| Room temperature     | `25`      | `77`                |
-| Negative temperature | `-10`     | `14`                |
-
-## Output
-
-```text
-All test cases passed successfully.
-```
-
-## Result
-
-Unit tests were successfully generated using AI to verify the temperature conversion function with positive, negative and standard reference values.
-
----
-
-# 7. MANUAL CODING VS AI-ASSISTED CODING
-
-| **Criteria**         | **Manual Coding**                    | **AI-Assisted Coding**                |
-| -------------------- | ------------------------------------ | ------------------------------------- |
-| Code Generation      | Written entirely by programmer       | AI generates an initial solution      |
-| Development Speed    | Usually slower                       | Generally faster                      |
-| Error Identification | Programmer identifies errors         | AI can identify common errors         |
-| Debugging            | Requires manual investigation        | AI suggests possible corrections      |
-| Optimization         | Programmer develops improvements     | AI can suggest alternative approaches |
-| Complexity Analysis  | Calculated by programmer             | AI can explain complexity             |
-| Unit Testing         | Test cases written manually          | AI can generate test cases            |
-| Code Explanation     | Programmer analyses the code         | AI can explain generated code         |
-| Learning             | Requires independent practice        | AI provides additional guidance       |
-| Verification         | Programmer checks the implementation | Human verification remains necessary  |
-
----
-
-# 8. CODE QUALITY ANALYSIS
-
-The generated programs were analysed based on the following factors:
-
-| **Factor**       | **Analysis**                                          |
-| ---------------- | ----------------------------------------------------- |
-| Correctness      | Programs generally produced the expected results      |
-| Readability      | AI-generated code was relatively simple to understand |
-| Efficiency       | AI suggested improved approaches for inefficient code |
-| Debugging        | Logical errors were identified and corrected          |
-| Testing          | AI generated multiple test scenarios                  |
-| Maintainability  | Structured programs were easier to modify             |
-| Development Time | AI assistance reduced initial implementation time     |
-| Explanation      | AI provided explanations of program functionality     |
-| Complexity       | Time and space complexity could be analysed using AI  |
-
-The outputs generated by different AI tools can be compared based on correctness, readability, efficiency, completeness and usefulness.
-
----
-
-# CONCLUSION
-
-The experiment demonstrated the use of AI tools for programming, debugging, optimization and testing.
-
-Python, C and Java programs were generated using AI assistance and analysed for their functionality and complexity.
-
-A logical error in a Python program was identified and corrected using AI. An inefficient recursive Fibonacci implementation was also optimized using an iterative approach.
-
-Unit test cases were generated for a temperature conversion function to verify its behaviour under different inputs.
-
-The comparison between manual coding and AI-assisted coding showed that AI can reduce development time, suggest alternative solutions and help programmers identify common errors.
-
-However, AI-generated code should always be reviewed, tested and verified by the programmer before being used in a real application.
-
----
-
-# RESULT
-
-The corresponding prompts were successfully executed using AI-assisted programming tools. Programs were generated, analysed, debugged, optimized and tested successfully.
+✨ END OF EXPERIMENT – 06 ✨
